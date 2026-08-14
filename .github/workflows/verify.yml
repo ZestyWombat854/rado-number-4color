@@ -1,0 +1,41 @@
+name: Re-verify all 28 values
+
+# Re-runs the fast, decisive layers on every push: all 28 lower-bound
+# certificates, the mechanical scaling-lemma check, one deterministic
+# hash regeneration per encoder class, and the hygiene scan.
+# NOT re-run here: full CNF-corpus regeneration (minutes, ~250 MB writes
+# at n=3321) and UNSAT re-solving (seconds to ~3 CPU-hours per instance,
+# 16-19 GB proofs for the largest) — see README for the manual commands;
+# verdicts + pinned hashes live in results/certification.tsv.
+
+on:
+  push:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: All 28 coloring certificates (independent checker)
+        run: |
+          for f in results/rado-xyc-k4-*.json; do python3 code/verify_coloring.py $f; done | tee verify.out
+          test "$(grep -c VALID verify.out)" = "28"
+          ! grep -q "BAD" verify.out
+      - name: Scaling lemma, mechanically (33 restrictions)
+        run: |
+          python3 code/check_scaling_lemma.py results | tee lemma.out
+          grep -q "33/33 restriction checks passed" lemma.out
+      - name: Deterministic CNF hashes — one per encoder class
+        run: |
+          python3 code/referee_encoder.py 0 45 a.cnf
+          sha256sum a.cnf | grep -q "^351dae8c7f0148c2"
+          python3 code/export_dimacs.py 4 10 441 b.cnf
+          sha256sum b.cnf | grep -q "^1bad69bd9d8b55bf"
+          python3 code/referee_encoder2.py 1 83 c.cnf
+          sha256sum c.cnf | grep -q "^cfbca991d8f20dd7"
+      - name: Hygiene scan
+        run: bash hygiene.sh

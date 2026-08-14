@@ -1,0 +1,59 @@
+2026-08-12 06:58	c=0	n=45	referee-UNSAT	drat-trim-VERIFIED	12s	cnf:351dae8c7f0148c2	drat:819c404bf2db7aac
+2026-08-12 07:03	c=2	n=121	referee-UNSAT	drat-trim-VERIFIED	157s	cnf:54e201ad7d8d89a0	drat:0aff27ca444454b4
+2026-08-12 07:29	c=3	n=161	referee-UNSAT	drat-trim-VERIFIED	21s	cnf:4b6692b9f700be1c	drat:eb558b424fcd47d4
+2026-08-12 07:38	c=4	n=201	referee-UNSAT	drat-trim-VERIFIED	275s	cnf:979a733a209f4fd3	drat:cd025a001cb025cc
+2026-08-12 07:40	c=5	n=241	referee-UNSAT	drat-trim-VERIFIED	66s	cnf:bd4a73f7da7a1f92	drat:32d4970bb6add313
+2026-08-12 07:53	c=6	n=281	referee-UNSAT	drat-trim-VERIFIED	428s	cnf:fc1f821516dc819b	drat:084fa0109f9ae7f9
+2026-08-12 07:54	c=7	n=321	referee-UNSAT	drat-trim-VERIFIED	37s	cnf:b81d40c6aa44a05a	drat:e947f42562040f3e
+2026-08-12 08:30	c=8	n=361	referee-UNSAT	drat-trim-VERIFIED	1318s	cnf:92ad4952472fc125	drat:06f35961c6f11211
+2026-08-12 08:56	c=36	n=1481	search-UNSAT	drat-trim-VERIFIED	1101s	cnf:75684557968f6e66	drat:0c88d44b9e62b593
+2026-08-12 09:06	c=10	n=441	search-UNSAT	drat-trim-VERIFIED	1265s	cnf:1bad69bd9d8b55bf	drat:58673573bfda1cf2
+2026-08-12 09:35	c=46	n=1881	search-UNSAT	drat-trim-VERIFIED	1948s	cnf:b6af20b291f8aabe	drat:730da62384008442
+2026-08-12 10:06	c=12	n=521	search-UNSAT	drat-trim-VERIFIED	2396s	cnf:aae8350a2382341a	drat:0aec14d1d09bdeed
+2026-08-12 11:02	c=16	n=681	search-UNSAT	drat-trim-VERIFIED	2276s	cnf:7abaac3feacf590b	drat:38e49694d589fad7
+2026-08-12 11:22	c=18	n=761	search-UNSAT	drat-trim-VERIFIED	929s	cnf:0f6f9d71179411b1	drat:ab5109423da1b7c7
+2026-08-12 11:35	c=22	n=921	search-UNSAT	drat-trim-VERIFIED	442s	cnf:44db901154cde0f2	drat:391ad27309bce3af
+2026-08-12 12:25	c=28	n=1161	search-UNSAT	drat-trim-VERIFIED	2275s	cnf:4f2d2e37e7a44d3c	drat:edca6001b83fd554
+2026-08-12 12:44	c=30	n=1241	search-UNSAT	drat-trim-VERIFIED	853s	cnf:8cba6cfaf44b7c71	drat:b886a2dcf8733915
+2026-08-12 22:27	c=40	n=1641	search-UNSAT	drat-trim-VERIFIED	1076s	cnf:0d1c9d253cc22ead	drat:61116347952a6d49
+2026-08-12 22:42	c=42	n=1721	search-UNSAT	drat-trim-VERIFIED	678s	cnf:99ad4a6c63d95784	drat:b7b6ea68c83effb3
+2026-08-13 00:07	c=22	n=921	search-UNSAT	drat-trim-VERIFIED	463s	cnf:44db901154cde0f2	drat:391ad27309bce3af
+2026-08-13 00:21	c=40	n=1641	search-UNSAT	drat-trim-VERIFIED	1158s	cnf:0d1c9d253cc22ead	drat:61116347952a6d49
+2026-08-13 00:28	c=10	n=441	search-UNSAT	drat-trim-VERIFIED	1161s	cnf:1bad69bd9d8b55bf	drat:58673573bfda1cf2
+2026-08-13 00:41	c=42	n=1721	search-UNSAT	drat-trim-VERIFIED	725s	cnf:99ad4a6c63d95784	drat:b7b6ea68c83effb3
+2026-08-13 01:04	c=28	n=1161	search-UNSAT	drat-trim-VERIFIED	2382s	cnf:4f2d2e37e7a44d3c	drat:edca6001b83fd554
+2026-08-13 01:21	c=46	n=1881	search-UNSAT	drat-trim-VERIFIED	1834s	cnf:b6af20b291f8aabe	drat:730da62384008442
+2026-08-13 01:34	c=12	n=521	search-UNSAT	drat-trim-VERIFIED	2292s	cnf:aae8350a2382341a	drat:0aec14d1d09bdeed
+2026-08-13 01:37	c=30	n=1241	search-UNSAT	drat-trim-VERIFIED	881s	cnf:8cba6cfaf44b7c71	drat:b886a2dcf8733915
+2026-08-13 01:40	c=60	n=2441	search-UNSAT	drat-trim-VERIFIED	513s	cnf:2691bed52ad6e35e	drat:12d7c677282e302a
+2026-08-13 02:01	c=78	n=3161	search-UNSAT	drat-trim-VERIFIED	912s	cnf:0333fca26c6cdfa2	drat:ca7e5ad58b059a1f
+2026-08-13 02:05	c=36	n=1481	search-UNSAT	drat-trim-VERIFIED	982s	cnf:75684557968f6e66	drat:0c88d44b9e62b593
+2026-08-13 02:41	c=16	n=681	search-UNSAT	drat-trim-VERIFIED	2136s	cnf:7abaac3feacf590b	drat:38e49694d589fad7
+2026-08-13 03:13	c=18	n=761	search-UNSAT	drat-trim-VERIFIED	835s	cnf:0f6f9d71179411b1	drat:ab5109423da1b7c7
+2026-08-13 08:38	c=82	n=3321	search-UNSAT	drat-trim-VERIFIED	23252s	cnf:3c9b21cac63601c4	drat:b1ad955ade479ad7
+2026-08-13 09:50	c=66	n=2681	search-UNSAT	drat-trim-VERIFIED	3254s	cnf:98e53c258d9e91a0	drat:f7b4520a2ec0a5ed
+2026-08-13 12:12	c=70	n=2841	search-UNSAT	drat-trim-VERIFIED	6653s	cnf:5393429efed28540	drat:93a7555db6224ea3
+2026-08-13 13:44	c=58	n=2361	referee2-UNSAT	independent-encoding-confirmed	1991s	cnf:26d4b803a9a699d5
+2026-08-13 13:45	c=52	n=2121	referee2-UNSAT	independent-encoding-confirmed	2045s	cnf:440c1140ab655732
+2026-08-13 14:22	c=72	n=2921	referee2-UNSAT	independent-encoding-confirmed	4282s	cnf:e10e75c6523003df
+2026-08-13 17:07	c=52	n=2121	search-UNSAT	drat-trim-VERIFIED(record-only)	13113s	cnf:610dbec6bace9968	proof-size: 19G
+2026-08-13 17:14	c=58	n=2361	search-UNSAT	drat-trim-VERIFIED(record-only)	11578s	cnf:9e5576d7091cbffb	proof-size: 16G
+2026-08-13 17:54	c=72	n=2921	search-UNSAT	drat-trim-VERIFIED(record-only)	13202s	cnf:d8ef8f3271796ce3	proof-size: 17G
+2026-08-13 18:37	c=1	n=83	search-UNSAT	drat-trim-VERIFIED	7s	cnf:91bd3cef812fec8b	drat:409efd6593938c47
+2026-08-13 18:37	c=1	n=83	referee2-UNSAT	independent-encoding-confirmed	7s	cnf:cfbca991d8f20dd7
+2026-08-13 18:51	c=78	n=3161	referee2-UNSAT	independent-encoding-confirmed	816s	cnf:e2eb629ce1ee8b20
+2026-08-13 19:05	c=66	n=2681	referee2-UNSAT	independent-encoding-confirmed	1653s	cnf:cab2e4bd9064671e
+2026-08-13 19:19	c=40	n=1641	referee2-UNSAT	independent-encoding-confirmed	850s	cnf:1f3a6770c5896b34
+2026-08-13 19:32	c=82	n=3321	referee2-UNSAT	independent-encoding-confirmed	3267s	cnf:4f25f3492fb9bce3
+2026-08-13 19:32	c=22	n=921	referee2-UNSAT	independent-encoding-confirmed	769s	cnf:1301f4295d94bff2
+2026-08-13 19:35	c=70	n=2841	referee2-UNSAT	independent-encoding-confirmed	3490s	cnf:3cf4888f8b347189
+2026-08-13 19:37	c=10	n=441	referee2-UNSAT	independent-encoding-confirmed	317s	cnf:61b8b07a28504b46
+2026-08-13 20:05	c=46	n=1881	referee2-UNSAT	independent-encoding-confirmed	4434s	cnf:bc86d792d0ee942b
+2026-08-13 20:11	c=30	n=1241	referee2-UNSAT	independent-encoding-confirmed	414s	cnf:1a42236aabc9c5ad
+2026-08-13 20:42	c=16	n=681	referee2-UNSAT	independent-encoding-confirmed	1824s	cnf:863afe0bfa4b4bc6
+2026-08-13 21:03	c=42	n=1721	referee2-UNSAT	independent-encoding-confirmed	5283s	cnf:912a2c1a9d14ae2a
+2026-08-13 21:53	c=28	n=1161	referee2-UNSAT	independent-encoding-confirmed	2955s	cnf:b3951df002ae8a90
+2026-08-13 22:22	c=12	n=521	referee2-UNSAT	independent-encoding-confirmed	1768s	cnf:13ee5326f631b885
+2026-08-13 22:38	c=18	n=761	referee2-UNSAT	independent-encoding-confirmed	386s	cnf:4bf75b5e7e53bb98
+2026-08-13 22:42	c=60	n=2441	referee2-UNSAT	independent-encoding-confirmed	11455s	cnf:a2cd44cd0eaa68cb
+2026-08-13 23:06	c=36	n=1481	referee2-UNSAT	independent-encoding-confirmed	2065s	cnf:03dcc512cdc980b2

@@ -1,0 +1,17 @@
+clean: eval( (0 occurrences)
+clean: exec( (0 occurrences)
+clean: import subprocess (0 occurrences)
+clean: import requests (0 occurrences)
+clean: import urllib (0 occurrences)
+clean: import http (0 occurrences)
+clean: import socket (0 occurrences)
+clean: /Users/ (0 occurrences)
+clean: /home/ (0 occurrences)
+clean: /tmp/ (0 occurrences)
+clean: TODO (0 occurrences)
+clean: FIXME (0 occurrences)
+clean: HACK (0 occurrences)
+clean: XXX (0 occurrences)
+clean: raise NotImplementedError (0 occurrences)
+
+HYGIENE: all checks passed
