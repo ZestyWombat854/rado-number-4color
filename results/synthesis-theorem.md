@@ -15,7 +15,7 @@ R_4(x+y+c=z).
 
 | Source | Contribution | Cites the others? |
 |---|---|---|
-| Malo 2000 (M.S. thesis, SDSU, full text access-restricted; abstract public) | R(1)=83, R(2)=121, R(3)=161 by exhaustive search; general upper/lower bound theorems; **exactness for all c ≡ 2 (mod 3) and c ≡ 3 (mod 4)** | — |
+| Malo 2000 (M.S. thesis, South Dakota State University, full text access-restricted; abstract public) | R(1)=83, R(2)=121, R(3)=161 by exhaustive search; general upper/lower bound theorems; **exactness for all c ≡ 2 (mod 3) and c ≡ 3 (mod 4)** | — |
 | Myers 2015 (Ph.D. thesis, Rutgers, under Zeilberger) | Table 4.8: exact R(c) for c ≤ 7 (45, 83, 121, 161, 201, 241, 281, **321**); Conjecture 4.9: R(c)=40c+41 for c ≥ 2; Theorem 4.12: R_r(x+y+c=z) ≥ ((3^r−1)/2)(c+1)+1 for all r, c (lower bound, explicit self-similar coloring); Conjecture 4.11: equality for c large | no Malo |
 | ABEMRS16 (Math. Comp., submitted 2014, published 2015/16) | Thm 5.8: exact R(c) for c ≤ 6 (independent of Myers); Cor 5.6: 40c+41 ≤ R(c) ≤ 44c+45 for all c ∈ N; §5.5 poses **"R(c) = 40c+41 for c ≥ 7. Is it true or not?"** as open; c=6 took 6.9 CPU-days in 2015 | no Malo, no Myers |
 
@@ -134,7 +134,7 @@ n = 441 UNSAT attempt in progress) is the first new frontier value.
 
 1. Human check of the Lemma/Theorem/Corollary proofs (≈1 page of elementary
    arguments; the load-bearing step is the sharpness bookkeeping).
-2. Obtain Malo 2000 full text via SDSU interlibrary loan to settle
+2. Obtain Malo 2000 full text via South Dakota State University interlibrary loan to settle
    attribution precisely.
 3. MathSciNet/Scholar citation sweep of the three sources.
 4. If clear: a short note ("The 4-colour Rado number of x+y+c=z: known
